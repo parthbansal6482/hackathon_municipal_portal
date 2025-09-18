@@ -1,0 +1,266 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum UserRole {
+  ADMIN
+  MANAGER
+  STAFF
+  VIEWER
+}
+
+enum UserStatus {
+  ACTIVE
+  INACTIVE
+  SUSPENDED
+  PENDING
+}
+
+enum ReportStatus {
+  SUBMITTED
+  UNDER_REVIEW
+  IN_PROGRESS
+  RESOLVED
+  CLOSED
+  REJECTED
+}
+
+enum ReportPriority {
+  LOW
+  MEDIUM
+  HIGH
+  URGENT
+}
+
+enum ReportCategory {
+  INFRASTRUCTURE
+  ENVIRONMENT
+  SAFETY
+  TRANSPORTATION
+  HOUSING
+  UTILITIES
+  HEALTH
+  EDUCATION
+  OTHER
+}
+
+enum TaskStatus {
+  PENDING
+  IN_PROGRESS
+  COMPLETED
+  CANCELLED
+  OVERDUE
+}
+
+enum TaskPriority {
+  LOW
+  MEDIUM
+  HIGH
+  URGENT
+}
+
+enum NotificationType {
+  REPORT_ASSIGNED
+  REPORT_STATUS_CHANGE
+  TASK_ASSIGNED
+  TASK_DUE_SOON
+  TASK_OVERDUE
+  SYSTEM_ANNOUNCEMENT
+}
+
+model User {
+  id                String      @id @default(cuid())
+  email             String      @unique
+  firstName         String
+  lastName          String
+  password          String?
+  role              UserRole    @default(STAFF)
+  status            UserStatus  @default(ACTIVE)
+  department        String?
+  phoneNumber       String?
+  profileImage      String?
+  googleId          String?     @unique
+  lastLoginAt       DateTime?
+  emailVerified     Boolean     @default(false)
+  emailVerifyToken  String?
+  resetPasswordToken String?
+  resetPasswordExpires DateTime?
+  createdAt         DateTime    @default(now())
+  updatedAt         DateTime    @updatedAt
+
+  // Relations
+  createdReports    Report[]    @relation("ReportCreator")
+  assignedReports   Report[]    @relation("ReportAssignee")
+  assignedTasks     Task[]      @relation("TaskAssignee")
+  createdTasks      Task[]      @relation("TaskCreator")
+  sentNotifications Notification[] @relation("NotificationSender")
+  receivedNotifications Notification[] @relation("NotificationReceiver")
+  auditLogs         AuditLog[]
+
+  @@map("users")
+}
+
+model Report {
+  id                String        @id @default(cuid())
+  title             String
+  description       String
+  category          ReportCategory
+  priority          ReportPriority @default(MEDIUM)
+  status            ReportStatus  @default(SUBMITTED)
+  location          String
+  latitude          Float?
+  longitude         Float?
+  images            String[]      @default([])
+  attachments       String[]      @default([])
+  tags              String[]      @default([])
+  estimatedCost     Decimal?
+  actualCost        Decimal?
+  estimatedTime     Int?          // in hours
+  actualTime        Int?          // in hours
+  submittedAt       DateTime      @default(now())
+  reviewedAt        DateTime?
+  startedAt         DateTime?
+  resolvedAt        DateTime?
+  closedAt          DateTime?
+  notes             String?
+  isPublic          Boolean       @default(false)
+  citizenName       String?
+  citizenEmail      String?
+  citizenPhone      String?
+  createdAt         DateTime      @default(now())
+  updatedAt         DateTime      @updatedAt
+
+  // Relations
+  createdBy         User          @relation("ReportCreator", fields: [createdById], references: [id])
+  createdById       String
+  assignedTo        User?         @relation("ReportAssignee", fields: [assignedToId], references: [id])
+  assignedToId      String?
+  tasks             Task[]
+  comments          Comment[]
+  auditLogs         AuditLog[]
+
+  @@map("reports")
+}
+
+model Task {
+  id                String        @id @default(cuid())
+  title             String
+  description       String
+  priority          TaskPriority  @default(MEDIUM)
+  status            TaskStatus    @default(PENDING)
+  dueDate           DateTime?
+  completedAt       DateTime?
+  estimatedHours    Int?
+  actualHours       Int?
+  attachments       String[]      @default([])
+  notes             String?
+  createdAt         DateTime      @default(now())
+  updatedAt         DateTime      @updatedAt
+
+  // Relations
+  reportId          String?
+  report            Report?       @relation(fields: [reportId], references: [id], onDelete: Cascade)
+  createdBy         User          @relation("TaskCreator", fields: [createdById], references: [id])
+  createdById       String
+  assignedTo        User          @relation("TaskAssignee", fields: [assignedToId], references: [id])
+  assignedToId      String
+  comments          Comment[]
+  auditLogs         AuditLog[]
+
+  @@map("tasks")
+}
+
+model Comment {
+  id                String        @id @default(cuid())
+  content           String
+  isInternal        Boolean       @default(false)
+  createdAt         DateTime      @default(now())
+  updatedAt         DateTime      @updatedAt
+
+  // Relations
+  reportId          String?
+  report            Report?       @relation(fields: [reportId], references: [id], onDelete: Cascade)
+  taskId            String?
+  task              Task?         @relation(fields: [taskId], references: [id], onDelete: Cascade)
+  authorId          String
+  author            User          @relation(fields: [authorId], references: [id])
+
+  @@map("comments")
+}
+
+model Notification {
+  id                String            @id @default(cuid())
+  type              NotificationType
+  title             String
+  message           String
+  isRead            Boolean           @default(false)
+  metadata          Json?
+  createdAt         DateTime          @default(now())
+  readAt            DateTime?
+
+  // Relations
+  senderId          String
+  sender            User              @relation("NotificationSender", fields: [senderId], references: [id])
+  receiverId        String
+  receiver          User              @relation("NotificationReceiver", fields: [receiverId], references: [id])
+
+  @@map("notifications")
+}
+
+model AuditLog {
+  id                String        @id @default(cuid())
+  action            String
+  entityType        String
+  entityId          String
+  oldValues         Json?
+  newValues         Json?
+  ipAddress         String?
+  userAgent         String?
+  timestamp         DateTime      @default(now())
+
+  // Relations
+  userId            String?
+  user              User?         @relation(fields: [userId], references: [id])
+  reportId          String?
+  report            Report?       @relation(fields: [reportId], references: [id])
+  taskId            String?
+  task              Task?         @relation(fields: [taskId], references: [id])
+
+  @@map("audit_logs")
+}
+
+model SystemSettings {
+  id                String        @id @default(cuid())
+  key               String        @unique
+  value             String
+  description       String?
+  isPublic          Boolean       @default(false)
+  createdAt         DateTime      @default(now())
+  updatedAt         DateTime      @updatedAt
+
+  @@map("system_settings")
+}
+
+model FileUpload {
+  id                String        @id @default(cuid())
+  filename          String
+  originalName      String
+  mimeType          String
+  size              Int
+  url               String
+  publicId          String?       // Cloudinary public ID
+  uploadedBy        String
+  entityType        String?       // report, task, user, etc.
+  entityId          String?
+  createdAt         DateTime      @default(now())
+
+  @@map("file_uploads")
+}

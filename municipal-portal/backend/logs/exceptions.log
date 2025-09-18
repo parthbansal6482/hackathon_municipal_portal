@@ -1,0 +1,858 @@
+{
+  error: Error: @prisma/client did not initialize yet. Please run "prisma generate" and try to import it again.
+      at new PrismaClient (C:\Users\parth\OneDrive\Desktop\hackathon\municipal-portal\backend\node_modules\.prisma\client\default.js:43:11)
+      at new Database (C:\Users\parth\OneDrive\Desktop\hackathon\municipal-portal\backend\src\config\database.js:6:19)
+      at Object.<anonymous> (C:\Users\parth\OneDrive\Desktop\hackathon\municipal-portal\backend\src\config\database.js:87:18)
+      at Module._compile (node:internal/modules/cjs/loader:1692:14)
+      at Object..js (node:internal/modules/cjs/loader:1824:10)
+      at Module.load (node:internal/modules/cjs/loader:1427:32)
+      at Module._load (node:internal/modules/cjs/loader:1250:12)
+      at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+      at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+      at Module.require (node:internal/modules/cjs/loader:1449:12),
+  level: 'error',
+  message: 'uncaughtException: @prisma/client did not initialize yet. Please run "prisma generate" and try to import it again.\n' +
+    'Error: @prisma/client did not initialize yet. Please run "prisma generate" and try to import it again.\n' +
+    '    at new PrismaClient (C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\node_modules\\.prisma\\client\\default.js:43:11)\n' +
+    '    at new Database (C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\config\\database.js:6:19)\n' +
+    '    at Object.<anonymous> (C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\config\\database.js:87:18)\n' +
+    '    at Module._compile (node:internal/modules/cjs/loader:1692:14)\n' +
+    '    at Object..js (node:internal/modules/cjs/loader:1824:10)\n' +
+    '    at Module.load (node:internal/modules/cjs/loader:1427:32)\n' +
+    '    at Module._load (node:internal/modules/cjs/loader:1250:12)\n' +
+    '    at TracingChannel.traceSync (node:diagnostics_channel:322:14)\n' +
+    '    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)\n' +
+    '    at Module.require (node:internal/modules/cjs/loader:1449:12)',
+  stack: 'Error: @prisma/client did not initialize yet. Please run "prisma generate" and try to import it again.\n' +
+    '    at new PrismaClient (C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\node_modules\\.prisma\\client\\default.js:43:11)\n' +
+    '    at new Database (C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\config\\database.js:6:19)\n' +
+    '    at Object.<anonymous> (C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\config\\database.js:87:18)\n' +
+    '    at Module._compile (node:internal/modules/cjs/loader:1692:14)\n' +
+    '    at Object..js (node:internal/modules/cjs/loader:1824:10)\n' +
+    '    at Module.load (node:internal/modules/cjs/loader:1427:32)\n' +
+    '    at Module._load (node:internal/modules/cjs/loader:1250:12)\n' +
+    '    at TracingChannel.traceSync (node:diagnostics_channel:322:14)\n' +
+    '    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)\n' +
+    '    at Module.require (node:internal/modules/cjs/loader:1449:12)',
+  exception: true,
+  date: 'Fri Sep 19 2025 01:31:54 GMT+0530 (India Standard Time)',
+  process: {
+    pid: 4552,
+    uid: null,
+    gid: null,
+    cwd: 'C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend',
+    execPath: 'C:\\Program Files\\nodejs\\node.exe',
+    version: 'v24.4.1',
+    argv: [
+      'C:\\Program Files\\nodejs\\node.exe',
+      'C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\app.js'
+    ],
+    memoryUsage: {
+      rss: 59289600,
+      heapTotal: 29147136,
+      heapUsed: 13222808,
+      external: 2337390,
+      arrayBuffers: 18851
+    }
+  },
+  os: { loadavg: [ 0, 0, 0 ], uptime: 25021.937 },
+  trace: [
+    {
+      column: 11,
+      file: 'C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\node_modules\\.prisma\\client\\default.js',
+      function: 'new PrismaClient',
+      line: 43,
+      method: null,
+      native: false
+    },
+    {
+      column: 19,
+      file: 'C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\config\\database.js',
+      function: 'new Database',
+      line: 6,
+      method: null,
+      native: false
+    },
+    {
+      column: 18,
+      file: 'C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\config\\database.js',
+      function: null,
+      line: 87,
+      method: null,
+      native: false
+    },
+    {
+      column: 14,
+      file: 'node:internal/modules/cjs/loader',
+      function: 'Module._compile',
+      line: 1692,
+      method: '_compile',
+      native: false
+    },
+    {
+      column: 10,
+      file: 'node:internal/modules/cjs/loader',
+      function: 'Object..js',
+      line: 1824,
+      method: '.js',
+      native: false
+    },
+    {
+      column: 32,
+      file: 'node:internal/modules/cjs/loader',
+      function: 'Module.load',
+      line: 1427,
+      method: 'load',
+      native: false
+    },
+    {
+      column: 12,
+      file: 'node:internal/modules/cjs/loader',
+      function: 'Module._load',
+      line: 1250,
+      method: '_load',
+      native: false
+    },
+    {
+      column: 14,
+      file: 'node:diagnostics_channel',
+      function: 'TracingChannel.traceSync',
+      line: 322,
+      method: 'traceSync',
+      native: false
+    },
+    {
+      column: 24,
+      file: 'node:internal/modules/cjs/loader',
+      function: 'wrapModuleLoad',
+      line: 235,
+      method: null,
+      native: false
+    },
+    {
+      column: 12,
+      file: 'node:internal/modules/cjs/loader',
+      function: 'Module.require',
+      line: 1449,
+      method: 'require',
+      native: false
+    }
+  ],
+  service: 'municipal-portal-backend',
+  timestamp: '2025-09-19 01:31:54'
+}
+{
+  error: Error: @prisma/client did not initialize yet. Please run "prisma generate" and try to import it again.
+      at new PrismaClient (C:\Users\parth\OneDrive\Desktop\hackathon\municipal-portal\backend\node_modules\.prisma\client\default.js:43:11)
+      at new Database (C:\Users\parth\OneDrive\Desktop\hackathon\municipal-portal\backend\src\config\database.js:6:19)
+      at Object.<anonymous> (C:\Users\parth\OneDrive\Desktop\hackathon\municipal-portal\backend\src\config\database.js:87:18)
+      at Module._compile (node:internal/modules/cjs/loader:1692:14)
+      at Object..js (node:internal/modules/cjs/loader:1824:10)
+      at Module.load (node:internal/modules/cjs/loader:1427:32)
+      at Module._load (node:internal/modules/cjs/loader:1250:12)
+      at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+      at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+      at Module.require (node:internal/modules/cjs/loader:1449:12),
+  level: 'error',
+  message: 'uncaughtException: @prisma/client did not initialize yet. Please run "prisma generate" and try to import it again.\n' +
+    'Error: @prisma/client did not initialize yet. Please run "prisma generate" and try to import it again.\n' +
+    '    at new PrismaClient (C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\node_modules\\.prisma\\client\\default.js:43:11)\n' +
+    '    at new Database (C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\config\\database.js:6:19)\n' +
+    '    at Object.<anonymous> (C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\config\\database.js:87:18)\n' +
+    '    at Module._compile (node:internal/modules/cjs/loader:1692:14)\n' +
+    '    at Object..js (node:internal/modules/cjs/loader:1824:10)\n' +
+    '    at Module.load (node:internal/modules/cjs/loader:1427:32)\n' +
+    '    at Module._load (node:internal/modules/cjs/loader:1250:12)\n' +
+    '    at TracingChannel.traceSync (node:diagnostics_channel:322:14)\n' +
+    '    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)\n' +
+    '    at Module.require (node:internal/modules/cjs/loader:1449:12)',
+  stack: 'Error: @prisma/client did not initialize yet. Please run "prisma generate" and try to import it again.\n' +
+    '    at new PrismaClient (C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\node_modules\\.prisma\\client\\default.js:43:11)\n' +
+    '    at new Database (C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\config\\database.js:6:19)\n' +
+    '    at Object.<anonymous> (C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\config\\database.js:87:18)\n' +
+    '    at Module._compile (node:internal/modules/cjs/loader:1692:14)\n' +
+    '    at Object..js (node:internal/modules/cjs/loader:1824:10)\n' +
+    '    at Module.load (node:internal/modules/cjs/loader:1427:32)\n' +
+    '    at Module._load (node:internal/modules/cjs/loader:1250:12)\n' +
+    '    at TracingChannel.traceSync (node:diagnostics_channel:322:14)\n' +
+    '    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)\n' +
+    '    at Module.require (node:internal/modules/cjs/loader:1449:12)',
+  exception: true,
+  date: 'Fri Sep 19 2025 01:32:25 GMT+0530 (India Standard Time)',
+  process: {
+    pid: 9404,
+    uid: null,
+    gid: null,
+    cwd: 'C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend',
+    execPath: 'C:\\Program Files\\nodejs\\node.exe',
+    version: 'v24.4.1',
+    argv: [
+      'C:\\Program Files\\nodejs\\node.exe',
+      'C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\app.js'
+    ],
+    memoryUsage: {
+      rss: 59834368,
+      heapTotal: 29147136,
+      heapUsed: 13215640,
+      external: 2337390,
+      arrayBuffers: 18851
+    }
+  },
+  os: { loadavg: [ 0, 0, 0 ], uptime: 25053.328 },
+  trace: [
+    {
+      column: 11,
+      file: 'C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\node_modules\\.prisma\\client\\default.js',
+      function: 'new PrismaClient',
+      line: 43,
+      method: null,
+      native: false
+    },
+    {
+      column: 19,
+      file: 'C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\config\\database.js',
+      function: 'new Database',
+      line: 6,
+      method: null,
+      native: false
+    },
+    {
+      column: 18,
+      file: 'C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\config\\database.js',
+      function: null,
+      line: 87,
+      method: null,
+      native: false
+    },
+    {
+      column: 14,
+      file: 'node:internal/modules/cjs/loader',
+      function: 'Module._compile',
+      line: 1692,
+      method: '_compile',
+      native: false
+    },
+    {
+      column: 10,
+      file: 'node:internal/modules/cjs/loader',
+      function: 'Object..js',
+      line: 1824,
+      method: '.js',
+      native: false
+    },
+    {
+      column: 32,
+      file: 'node:internal/modules/cjs/loader',
+      function: 'Module.load',
+      line: 1427,
+      method: 'load',
+      native: false
+    },
+    {
+      column: 12,
+      file: 'node:internal/modules/cjs/loader',
+      function: 'Module._load',
+      line: 1250,
+      method: '_load',
+      native: false
+    },
+    {
+      column: 14,
+      file: 'node:diagnostics_channel',
+      function: 'TracingChannel.traceSync',
+      line: 322,
+      method: 'traceSync',
+      native: false
+    },
+    {
+      column: 24,
+      file: 'node:internal/modules/cjs/loader',
+      function: 'wrapModuleLoad',
+      line: 235,
+      method: null,
+      native: false
+    },
+    {
+      column: 12,
+      file: 'node:internal/modules/cjs/loader',
+      function: 'Module.require',
+      line: 1449,
+      method: 'require',
+      native: false
+    }
+  ],
+  service: 'municipal-portal-backend',
+  timestamp: '2025-09-19 01:32:25'
+}
+{
+  error: Error: @prisma/client did not initialize yet. Please run "prisma generate" and try to import it again.
+      at new PrismaClient (C:\Users\parth\OneDrive\Desktop\hackathon\municipal-portal\backend\node_modules\.prisma\client\default.js:43:11)
+      at new Database (C:\Users\parth\OneDrive\Desktop\hackathon\municipal-portal\backend\src\config\database.js:6:19)
+      at Object.<anonymous> (C:\Users\parth\OneDrive\Desktop\hackathon\municipal-portal\backend\src\config\database.js:87:18)
+      at Module._compile (node:internal/modules/cjs/loader:1692:14)
+      at Object..js (node:internal/modules/cjs/loader:1824:10)
+      at Module.load (node:internal/modules/cjs/loader:1427:32)
+      at Module._load (node:internal/modules/cjs/loader:1250:12)
+      at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+      at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+      at Module.require (node:internal/modules/cjs/loader:1449:12),
+  level: 'error',
+  message: 'uncaughtException: @prisma/client did not initialize yet. Please run "prisma generate" and try to import it again.\n' +
+    'Error: @prisma/client did not initialize yet. Please run "prisma generate" and try to import it again.\n' +
+    '    at new PrismaClient (C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\node_modules\\.prisma\\client\\default.js:43:11)\n' +
+    '    at new Database (C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\config\\database.js:6:19)\n' +
+    '    at Object.<anonymous> (C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\config\\database.js:87:18)\n' +
+    '    at Module._compile (node:internal/modules/cjs/loader:1692:14)\n' +
+    '    at Object..js (node:internal/modules/cjs/loader:1824:10)\n' +
+    '    at Module.load (node:internal/modules/cjs/loader:1427:32)\n' +
+    '    at Module._load (node:internal/modules/cjs/loader:1250:12)\n' +
+    '    at TracingChannel.traceSync (node:diagnostics_channel:322:14)\n' +
+    '    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)\n' +
+    '    at Module.require (node:internal/modules/cjs/loader:1449:12)',
+  stack: 'Error: @prisma/client did not initialize yet. Please run "prisma generate" and try to import it again.\n' +
+    '    at new PrismaClient (C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\node_modules\\.prisma\\client\\default.js:43:11)\n' +
+    '    at new Database (C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\config\\database.js:6:19)\n' +
+    '    at Object.<anonymous> (C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\config\\database.js:87:18)\n' +
+    '    at Module._compile (node:internal/modules/cjs/loader:1692:14)\n' +
+    '    at Object..js (node:internal/modules/cjs/loader:1824:10)\n' +
+    '    at Module.load (node:internal/modules/cjs/loader:1427:32)\n' +
+    '    at Module._load (node:internal/modules/cjs/loader:1250:12)\n' +
+    '    at TracingChannel.traceSync (node:diagnostics_channel:322:14)\n' +
+    '    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)\n' +
+    '    at Module.require (node:internal/modules/cjs/loader:1449:12)',
+  exception: true,
+  date: 'Fri Sep 19 2025 01:32:27 GMT+0530 (India Standard Time)',
+  process: {
+    pid: 9856,
+    uid: null,
+    gid: null,
+    cwd: 'C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend',
+    execPath: 'C:\\Program Files\\nodejs\\node.exe',
+    version: 'v24.4.1',
+    argv: [
+      'C:\\Program Files\\nodejs\\node.exe',
+      'C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\app.js'
+    ],
+    memoryUsage: {
+      rss: 59437056,
+      heapTotal: 29147136,
+      heapUsed: 13073232,
+      external: 2337390,
+      arrayBuffers: 18851
+    }
+  },
+  os: { loadavg: [ 0, 0, 0 ], uptime: 25055.671 },
+  trace: [
+    {
+      column: 11,
+      file: 'C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\node_modules\\.prisma\\client\\default.js',
+      function: 'new PrismaClient',
+      line: 43,
+      method: null,
+      native: false
+    },
+    {
+      column: 19,
+      file: 'C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\config\\database.js',
+      function: 'new Database',
+      line: 6,
+      method: null,
+      native: false
+    },
+    {
+      column: 18,
+      file: 'C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\config\\database.js',
+      function: null,
+      line: 87,
+      method: null,
+      native: false
+    },
+    {
+      column: 14,
+      file: 'node:internal/modules/cjs/loader',
+      function: 'Module._compile',
+      line: 1692,
+      method: '_compile',
+      native: false
+    },
+    {
+      column: 10,
+      file: 'node:internal/modules/cjs/loader',
+      function: 'Object..js',
+      line: 1824,
+      method: '.js',
+      native: false
+    },
+    {
+      column: 32,
+      file: 'node:internal/modules/cjs/loader',
+      function: 'Module.load',
+      line: 1427,
+      method: 'load',
+      native: false
+    },
+    {
+      column: 12,
+      file: 'node:internal/modules/cjs/loader',
+      function: 'Module._load',
+      line: 1250,
+      method: '_load',
+      native: false
+    },
+    {
+      column: 14,
+      file: 'node:diagnostics_channel',
+      function: 'TracingChannel.traceSync',
+      line: 322,
+      method: 'traceSync',
+      native: false
+    },
+    {
+      column: 24,
+      file: 'node:internal/modules/cjs/loader',
+      function: 'wrapModuleLoad',
+      line: 235,
+      method: null,
+      native: false
+    },
+    {
+      column: 12,
+      file: 'node:internal/modules/cjs/loader',
+      function: 'Module.require',
+      line: 1449,
+      method: 'require',
+      native: false
+    }
+  ],
+  service: 'municipal-portal-backend',
+  timestamp: '2025-09-19 01:32:27'
+}
+{
+  error: Error: @prisma/client did not initialize yet. Please run "prisma generate" and try to import it again.
+      at new PrismaClient (C:\Users\parth\OneDrive\Desktop\hackathon\municipal-portal\backend\node_modules\.prisma\client\default.js:43:11)
+      at new Database (C:\Users\parth\OneDrive\Desktop\hackathon\municipal-portal\backend\src\config\database.js:6:19)
+      at Object.<anonymous> (C:\Users\parth\OneDrive\Desktop\hackathon\municipal-portal\backend\src\config\database.js:87:18)
+      at Module._compile (node:internal/modules/cjs/loader:1692:14)
+      at Object..js (node:internal/modules/cjs/loader:1824:10)
+      at Module.load (node:internal/modules/cjs/loader:1427:32)
+      at Module._load (node:internal/modules/cjs/loader:1250:12)
+      at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+      at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+      at Module.require (node:internal/modules/cjs/loader:1449:12),
+  level: 'error',
+  message: 'uncaughtException: @prisma/client did not initialize yet. Please run "prisma generate" and try to import it again.\n' +
+    'Error: @prisma/client did not initialize yet. Please run "prisma generate" and try to import it again.\n' +
+    '    at new PrismaClient (C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\node_modules\\.prisma\\client\\default.js:43:11)\n' +
+    '    at new Database (C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\config\\database.js:6:19)\n' +
+    '    at Object.<anonymous> (C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\config\\database.js:87:18)\n' +
+    '    at Module._compile (node:internal/modules/cjs/loader:1692:14)\n' +
+    '    at Object..js (node:internal/modules/cjs/loader:1824:10)\n' +
+    '    at Module.load (node:internal/modules/cjs/loader:1427:32)\n' +
+    '    at Module._load (node:internal/modules/cjs/loader:1250:12)\n' +
+    '    at TracingChannel.traceSync (node:diagnostics_channel:322:14)\n' +
+    '    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)\n' +
+    '    at Module.require (node:internal/modules/cjs/loader:1449:12)',
+  stack: 'Error: @prisma/client did not initialize yet. Please run "prisma generate" and try to import it again.\n' +
+    '    at new PrismaClient (C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\node_modules\\.prisma\\client\\default.js:43:11)\n' +
+    '    at new Database (C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\config\\database.js:6:19)\n' +
+    '    at Object.<anonymous> (C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\config\\database.js:87:18)\n' +
+    '    at Module._compile (node:internal/modules/cjs/loader:1692:14)\n' +
+    '    at Object..js (node:internal/modules/cjs/loader:1824:10)\n' +
+    '    at Module.load (node:internal/modules/cjs/loader:1427:32)\n' +
+    '    at Module._load (node:internal/modules/cjs/loader:1250:12)\n' +
+    '    at TracingChannel.traceSync (node:diagnostics_channel:322:14)\n' +
+    '    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)\n' +
+    '    at Module.require (node:internal/modules/cjs/loader:1449:12)',
+  exception: true,
+  date: 'Fri Sep 19 2025 01:32:44 GMT+0530 (India Standard Time)',
+  process: {
+    pid: 10280,
+    uid: null,
+    gid: null,
+    cwd: 'C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src',
+    execPath: 'C:\\Program Files\\nodejs\\node.exe',
+    version: 'v24.4.1',
+    argv: [
+      'C:\\Program Files\\nodejs\\node.exe',
+      'C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\app.js'
+    ],
+    memoryUsage: {
+      rss: 57327616,
+      heapTotal: 29147136,
+      heapUsed: 12823968,
+      external: 2212781,
+      arrayBuffers: 18675
+    }
+  },
+  os: { loadavg: [ 0, 0, 0 ], uptime: 25072 },
+  trace: [
+    {
+      column: 11,
+      file: 'C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\node_modules\\.prisma\\client\\default.js',
+      function: 'new PrismaClient',
+      line: 43,
+      method: null,
+      native: false
+    },
+    {
+      column: 19,
+      file: 'C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\config\\database.js',
+      function: 'new Database',
+      line: 6,
+      method: null,
+      native: false
+    },
+    {
+      column: 18,
+      file: 'C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\config\\database.js',
+      function: null,
+      line: 87,
+      method: null,
+      native: false
+    },
+    {
+      column: 14,
+      file: 'node:internal/modules/cjs/loader',
+      function: 'Module._compile',
+      line: 1692,
+      method: '_compile',
+      native: false
+    },
+    {
+      column: 10,
+      file: 'node:internal/modules/cjs/loader',
+      function: 'Object..js',
+      line: 1824,
+      method: '.js',
+      native: false
+    },
+    {
+      column: 32,
+      file: 'node:internal/modules/cjs/loader',
+      function: 'Module.load',
+      line: 1427,
+      method: 'load',
+      native: false
+    },
+    {
+      column: 12,
+      file: 'node:internal/modules/cjs/loader',
+      function: 'Module._load',
+      line: 1250,
+      method: '_load',
+      native: false
+    },
+    {
+      column: 14,
+      file: 'node:diagnostics_channel',
+      function: 'TracingChannel.traceSync',
+      line: 322,
+      method: 'traceSync',
+      native: false
+    },
+    {
+      column: 24,
+      file: 'node:internal/modules/cjs/loader',
+      function: 'wrapModuleLoad',
+      line: 235,
+      method: null,
+      native: false
+    },
+    {
+      column: 12,
+      file: 'node:internal/modules/cjs/loader',
+      function: 'Module.require',
+      line: 1449,
+      method: 'require',
+      native: false
+    }
+  ],
+  service: 'municipal-portal-backend',
+  timestamp: '2025-09-19 01:32:44'
+}
+{
+  error: Error: @prisma/client did not initialize yet. Please run "prisma generate" and try to import it again.
+      at new PrismaClient (C:\Users\parth\OneDrive\Desktop\hackathon\municipal-portal\backend\node_modules\.prisma\client\default.js:43:11)
+      at new Database (C:\Users\parth\OneDrive\Desktop\hackathon\municipal-portal\backend\src\config\database.js:6:19)
+      at Object.<anonymous> (C:\Users\parth\OneDrive\Desktop\hackathon\municipal-portal\backend\src\config\database.js:87:18)
+      at Module._compile (node:internal/modules/cjs/loader:1692:14)
+      at Object..js (node:internal/modules/cjs/loader:1824:10)
+      at Module.load (node:internal/modules/cjs/loader:1427:32)
+      at Module._load (node:internal/modules/cjs/loader:1250:12)
+      at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+      at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+      at Module.require (node:internal/modules/cjs/loader:1449:12),
+  level: 'error',
+  message: 'uncaughtException: @prisma/client did not initialize yet. Please run "prisma generate" and try to import it again.\n' +
+    'Error: @prisma/client did not initialize yet. Please run "prisma generate" and try to import it again.\n' +
+    '    at new PrismaClient (C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\node_modules\\.prisma\\client\\default.js:43:11)\n' +
+    '    at new Database (C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\config\\database.js:6:19)\n' +
+    '    at Object.<anonymous> (C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\config\\database.js:87:18)\n' +
+    '    at Module._compile (node:internal/modules/cjs/loader:1692:14)\n' +
+    '    at Object..js (node:internal/modules/cjs/loader:1824:10)\n' +
+    '    at Module.load (node:internal/modules/cjs/loader:1427:32)\n' +
+    '    at Module._load (node:internal/modules/cjs/loader:1250:12)\n' +
+    '    at TracingChannel.traceSync (node:diagnostics_channel:322:14)\n' +
+    '    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)\n' +
+    '    at Module.require (node:internal/modules/cjs/loader:1449:12)',
+  stack: 'Error: @prisma/client did not initialize yet. Please run "prisma generate" and try to import it again.\n' +
+    '    at new PrismaClient (C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\node_modules\\.prisma\\client\\default.js:43:11)\n' +
+    '    at new Database (C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\config\\database.js:6:19)\n' +
+    '    at Object.<anonymous> (C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\config\\database.js:87:18)\n' +
+    '    at Module._compile (node:internal/modules/cjs/loader:1692:14)\n' +
+    '    at Object..js (node:internal/modules/cjs/loader:1824:10)\n' +
+    '    at Module.load (node:internal/modules/cjs/loader:1427:32)\n' +
+    '    at Module._load (node:internal/modules/cjs/loader:1250:12)\n' +
+    '    at TracingChannel.traceSync (node:diagnostics_channel:322:14)\n' +
+    '    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)\n' +
+    '    at Module.require (node:internal/modules/cjs/loader:1449:12)',
+  exception: true,
+  date: 'Fri Sep 19 2025 01:32:49 GMT+0530 (India Standard Time)',
+  process: {
+    pid: 2900,
+    uid: null,
+    gid: null,
+    cwd: 'C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend',
+    execPath: 'C:\\Program Files\\nodejs\\node.exe',
+    version: 'v24.4.1',
+    argv: [
+      'C:\\Program Files\\nodejs\\node.exe',
+      'C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\app.js'
+    ],
+    memoryUsage: {
+      rss: 58818560,
+      heapTotal: 28622848,
+      heapUsed: 12776952,
+      external: 2212781,
+      arrayBuffers: 18675
+    }
+  },
+  os: { loadavg: [ 0, 0, 0 ], uptime: 25077.781 },
+  trace: [
+    {
+      column: 11,
+      file: 'C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\node_modules\\.prisma\\client\\default.js',
+      function: 'new PrismaClient',
+      line: 43,
+      method: null,
+      native: false
+    },
+    {
+      column: 19,
+      file: 'C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\config\\database.js',
+      function: 'new Database',
+      line: 6,
+      method: null,
+      native: false
+    },
+    {
+      column: 18,
+      file: 'C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\config\\database.js',
+      function: null,
+      line: 87,
+      method: null,
+      native: false
+    },
+    {
+      column: 14,
+      file: 'node:internal/modules/cjs/loader',
+      function: 'Module._compile',
+      line: 1692,
+      method: '_compile',
+      native: false
+    },
+    {
+      column: 10,
+      file: 'node:internal/modules/cjs/loader',
+      function: 'Object..js',
+      line: 1824,
+      method: '.js',
+      native: false
+    },
+    {
+      column: 32,
+      file: 'node:internal/modules/cjs/loader',
+      function: 'Module.load',
+      line: 1427,
+      method: 'load',
+      native: false
+    },
+    {
+      column: 12,
+      file: 'node:internal/modules/cjs/loader',
+      function: 'Module._load',
+      line: 1250,
+      method: '_load',
+      native: false
+    },
+    {
+      column: 14,
+      file: 'node:diagnostics_channel',
+      function: 'TracingChannel.traceSync',
+      line: 322,
+      method: 'traceSync',
+      native: false
+    },
+    {
+      column: 24,
+      file: 'node:internal/modules/cjs/loader',
+      function: 'wrapModuleLoad',
+      line: 235,
+      method: null,
+      native: false
+    },
+    {
+      column: 12,
+      file: 'node:internal/modules/cjs/loader',
+      function: 'Module.require',
+      line: 1449,
+      method: 'require',
+      native: false
+    }
+  ],
+  service: 'municipal-portal-backend',
+  timestamp: '2025-09-19 01:32:49'
+}
+{
+  error: Error: @prisma/client did not initialize yet. Please run "prisma generate" and try to import it again.
+      at new PrismaClient (C:\Users\parth\OneDrive\Desktop\hackathon\municipal-portal\backend\node_modules\.prisma\client\default.js:43:11)
+      at new Database (C:\Users\parth\OneDrive\Desktop\hackathon\municipal-portal\backend\src\config\database.js:6:19)
+      at Object.<anonymous> (C:\Users\parth\OneDrive\Desktop\hackathon\municipal-portal\backend\src\config\database.js:87:18)
+      at Module._compile (node:internal/modules/cjs/loader:1692:14)
+      at Object..js (node:internal/modules/cjs/loader:1824:10)
+      at Module.load (node:internal/modules/cjs/loader:1427:32)
+      at Module._load (node:internal/modules/cjs/loader:1250:12)
+      at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+      at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+      at Module.require (node:internal/modules/cjs/loader:1449:12),
+  level: 'error',
+  message: 'uncaughtException: @prisma/client did not initialize yet. Please run "prisma generate" and try to import it again.\n' +
+    'Error: @prisma/client did not initialize yet. Please run "prisma generate" and try to import it again.\n' +
+    '    at new PrismaClient (C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\node_modules\\.prisma\\client\\default.js:43:11)\n' +
+    '    at new Database (C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\config\\database.js:6:19)\n' +
+    '    at Object.<anonymous> (C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\config\\database.js:87:18)\n' +
+    '    at Module._compile (node:internal/modules/cjs/loader:1692:14)\n' +
+    '    at Object..js (node:internal/modules/cjs/loader:1824:10)\n' +
+    '    at Module.load (node:internal/modules/cjs/loader:1427:32)\n' +
+    '    at Module._load (node:internal/modules/cjs/loader:1250:12)\n' +
+    '    at TracingChannel.traceSync (node:diagnostics_channel:322:14)\n' +
+    '    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)\n' +
+    '    at Module.require (node:internal/modules/cjs/loader:1449:12)',
+  stack: 'Error: @prisma/client did not initialize yet. Please run "prisma generate" and try to import it again.\n' +
+    '    at new PrismaClient (C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\node_modules\\.prisma\\client\\default.js:43:11)\n' +
+    '    at new Database (C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\config\\database.js:6:19)\n' +
+    '    at Object.<anonymous> (C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\config\\database.js:87:18)\n' +
+    '    at Module._compile (node:internal/modules/cjs/loader:1692:14)\n' +
+    '    at Object..js (node:internal/modules/cjs/loader:1824:10)\n' +
+    '    at Module.load (node:internal/modules/cjs/loader:1427:32)\n' +
+    '    at Module._load (node:internal/modules/cjs/loader:1250:12)\n' +
+    '    at TracingChannel.traceSync (node:diagnostics_channel:322:14)\n' +
+    '    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)\n' +
+    '    at Module.require (node:internal/modules/cjs/loader:1449:12)',
+  exception: true,
+  date: 'Fri Sep 19 2025 01:34:27 GMT+0530 (India Standard Time)',
+  process: {
+    pid: 5568,
+    uid: null,
+    gid: null,
+    cwd: 'C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend',
+    execPath: 'C:\\Program Files\\nodejs\\node.exe',
+    version: 'v24.4.1',
+    argv: [
+      'C:\\Program Files\\nodejs\\node.exe',
+      'C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\app.js'
+    ],
+    memoryUsage: {
+      rss: 58904576,
+      heapTotal: 29147136,
+      heapUsed: 12767392,
+      external: 2212781,
+      arrayBuffers: 18675
+    }
+  },
+  os: { loadavg: [ 0, 0, 0 ], uptime: 25175.812 },
+  trace: [
+    {
+      column: 11,
+      file: 'C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\node_modules\\.prisma\\client\\default.js',
+      function: 'new PrismaClient',
+      line: 43,
+      method: null,
+      native: false
+    },
+    {
+      column: 19,
+      file: 'C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\config\\database.js',
+      function: 'new Database',
+      line: 6,
+      method: null,
+      native: false
+    },
+    {
+      column: 18,
+      file: 'C:\\Users\\parth\\OneDrive\\Desktop\\hackathon\\municipal-portal\\backend\\src\\config\\database.js',
+      function: null,
+      line: 87,
+      method: null,
+      native: false
+    },
+    {
+      column: 14,
+      file: 'node:internal/modules/cjs/loader',
+      function: 'Module._compile',
+      line: 1692,
+      method: '_compile',
+      native: false
+    },
+    {
+      column: 10,
+      file: 'node:internal/modules/cjs/loader',
+      function: 'Object..js',
+      line: 1824,
+      method: '.js',
+      native: false
+    },
+    {
+      column: 32,
+      file: 'node:internal/modules/cjs/loader',
+      function: 'Module.load',
+      line: 1427,
+      method: 'load',
+      native: false
+    },
+    {
+      column: 12,
+      file: 'node:internal/modules/cjs/loader',
+      function: 'Module._load',
+      line: 1250,
+      method: '_load',
+      native: false
+    },
+    {
+      column: 14,
+      file: 'node:diagnostics_channel',
+      function: 'TracingChannel.traceSync',
+      line: 322,
+      method: 'traceSync',
+      native: false
+    },
+    {
+      column: 24,
+      file: 'node:internal/modules/cjs/loader',
+      function: 'wrapModuleLoad',
+      line: 235,
+      method: null,
+      native: false
+    },
+    {
+      column: 12,
+      file: 'node:internal/modules/cjs/loader',
+      function: 'Module.require',
+      line: 1449,
+      method: 'require',
+      native: false
+    }
+  ],
+  service: 'municipal-portal-backend',
+  timestamp: '2025-09-19 01:34:27'
+}
